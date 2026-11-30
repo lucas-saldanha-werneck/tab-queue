@@ -44,6 +44,8 @@ claude plugin marketplace add lucas-saldanha-werneck/tab-queue
 claude plugin install tab-queue@tab-queue
 ```
 
+Skill only (any agent): `npx skills add lucas-saldanha-werneck/tab-queue`
+
 Then ask Claude to "install the tab queue", or run the command yourself (`bin/tab-queue` in the plugin folder, or a
 clone of this repo).
 
