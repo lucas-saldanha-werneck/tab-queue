@@ -6,7 +6,7 @@
 // Config: ~/.config/tab-queue/config.json (or $TQ_CONFIG_FILE). Log: ~/.local/state/tab-queue/robot.log
 ObjC.import('Foundation');
 
-var ROBOT_VERSION = '0.2.1';
+var ROBOT_VERSION = '0.3.0';
 
 function run(argv) {
   argv = argv || [];
