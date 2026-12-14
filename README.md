@@ -3,6 +3,7 @@
 [![CI](https://github.com/lucas-saldanha-werneck/tab-queue/actions/workflows/test.yml/badge.svg)](https://github.com/lucas-saldanha-werneck/tab-queue/actions/workflows/test.yml)
 [![License](https://img.shields.io/github/license/lucas-saldanha-werneck/tab-queue)](LICENSE)
 [![Version](https://img.shields.io/badge/version-0.3.0-blue)](CHANGELOG.md)
+[![plugin score](https://img.shields.io/badge/plugin%20score-95.0%20A-brightgreen)](https://github.com/NVIDIA/SkillEvaluator)
 
 One Chrome window on your Mac becomes a queue you can see from your phone or another computer. You watch, read or
 reply, then tap **Done**, and the tab closes on the Mac. A link you send from the phone opens on the Mac in the
